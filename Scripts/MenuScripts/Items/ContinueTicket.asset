@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6080381f7da5348d6a8e502a6dae12b8, type: 3}
+  m_Name: ContinueTicket
+  m_EditorClassIdentifier: 
+  ID: Type_ContinueTicket
+  Category: 2
+  Icon: {fileID: 152811537136535293, guid: 252d1f9f9eb6dfe46873735361f596d6, type: 3}
+  Prefab: {fileID: 722036189494806062, guid: cbcb29e56e33342d8abe5038d30d5b5f, type: 3}
+  Saver: {fileID: 11400000, guid: a6309a44e0e2b45829ed270a64314fc2, type: 2}

@@ -1,0 +1,19 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6080381f7da5348d6a8e502a6dae12b8, type: 3}
+  m_Name: GatyaTicket
+  m_EditorClassIdentifier: 
+  ID: Type_GatyaTicket
+  Category: 1
+  Icon: {fileID: 3709838685144421761, guid: 604f92c9fa27a544ab3997807313c644, type: 3}
+  Prefab: {fileID: 2071161514622537937, guid: 5893136eba9894f39b70d18f39350027, type: 3}
+  Saver: {fileID: 11400000, guid: 2274602b768b14d38935c485c0c6162b, type: 2}

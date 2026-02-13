@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2e3f33f092f3441b784afe0402404038, type: 3}
+  m_Name: WeeklyRewardList
+  m_EditorClassIdentifier: 
+  _days:
+  - Rewards:
+    - Category: 0
+      Amount: 70
+  - Rewards:
+    - Category: 1
+      Amount: 5
+  - Rewards:
+    - Category: 0
+      Amount: 70
+    - Category: 1
+      Amount: 3
+  - Rewards:
+    - Category: 0
+      Amount: 100
+  - Rewards:
+    - Category: 0
+      Amount: 150
+    - Category: 1
+      Amount: 5

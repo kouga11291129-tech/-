@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2891578d468234553b14b6bfb44db506, type: 3}
+  m_Name: LevelRewardMaster
+  m_EditorClassIdentifier: 
+  Rewards:
+  - RewardTypeSO: {fileID: 11400000, guid: b0047b3ecddb04970a54d3aaa2f92bce, type: 2}
+    ItemID: 
+    Quantity: 100
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: 267e8857a38964351bf364a50bbe888a, type: 2}
+    ItemID: 
+    Quantity: 3
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: 3710c538a48b440b39ae486d13357714, type: 2}
+    ItemID: 
+    Quantity: 4
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: b0047b3ecddb04970a54d3aaa2f92bce, type: 2}
+    ItemID: 
+    Quantity: 120
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: 267e8857a38964351bf364a50bbe888a, type: 2}
+    ItemID: 
+    Quantity: 4
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: 3710c538a48b440b39ae486d13357714, type: 2}
+    ItemID: 
+    Quantity: 5
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: b0047b3ecddb04970a54d3aaa2f92bce, type: 2}
+    ItemID: 
+    Quantity: 130
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: 267e8857a38964351bf364a50bbe888a, type: 2}
+    ItemID: 
+    Quantity: 4
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: 3710c538a48b440b39ae486d13357714, type: 2}
+    ItemID: 
+    Quantity: 5
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: b0047b3ecddb04970a54d3aaa2f92bce, type: 2}
+    ItemID: 
+    Quantity: 300
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: 267e8857a38964351bf364a50bbe888a, type: 2}
+    ItemID: 
+    Quantity: 7
+    OverrideImage: {fileID: 0}
+    Description: 
+  - RewardTypeSO: {fileID: 11400000, guid: fb1a1dc9b393640afbe13978dc69f0e6, type: 2}
+    ItemID: Egg_04
+    Quantity: 0
+    OverrideImage: {fileID: 21300000, guid: 37e07b1bd28380b4f9cbfa0fc8bd564c, type: 3}
+    Description: Blue&White
+  - RewardTypeSO: {fileID: 11400000, guid: fb1a1dc9b393640afbe13978dc69f0e6, type: 2}
+    ItemID: Egg_05
+    Quantity: 0
+    OverrideImage: {fileID: 21300000, guid: 37e07b1bd28380b4f9cbfa0fc8bd564c, type: 3}
+    Description: Red&Black
+  - RewardTypeSO: {fileID: 11400000, guid: fb1a1dc9b393640afbe13978dc69f0e6, type: 2}
+    ItemID: Egg_06
+    Quantity: 0
+    OverrideImage: {fileID: 21300000, guid: 37e07b1bd28380b4f9cbfa0fc8bd564c, type: 3}
+    Description: Yiellow&Black
+  - RewardTypeSO: {fileID: 11400000, guid: b0047b3ecddb04970a54d3aaa2f92bce, type: 2}
+    ItemID: 
+    Quantity: 300
+    OverrideImage: {fileID: 0}
+    Description: 
